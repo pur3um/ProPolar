@@ -36,11 +36,14 @@ subspace whose rank grows during INR training, and holds the peak learning rate 
 ## BibTeX
 
 ```bibtex
-@inproceedings{kim2026propolar,
-  title     = {{ProPolar}: Progressive Polar Decomposition for Implicit Neural Representations},
-  author    = {Pureum Kim and Younggeon Ryu and Dongyoon Lee and Hae Beom Lee and Kyong Hwan Jin},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+@misc{kim2026propolarprogressivepolardecomposition,
+      title={ProPolar: Progressive Polar Decomposition for Implicit Neural Representations}, 
+      author={Pureum Kim and Younggeon Ryu and Dongyoon Lee and Hae Beom Lee and Kyong Hwan Jin},
+      year={2026},
+      eprint={2611.33567},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.33567}, 
 }
 ```
 
