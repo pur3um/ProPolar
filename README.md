@@ -10,7 +10,9 @@
 >
 > **NeurIPS 2026**
 
-![Code](https://img.shields.io/badge/Code-Coming%20soon-lightgrey.svg?logo=github)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://pur3um.github.io/ProPolar/)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.33567-b31b1b.svg)](https://arxiv.org/abs/2611.33567)
+[![Code](https://img.shields.io/badge/Code-progressive--inrs-black.svg?logo=github)](https://github.com/pur3um/progressive-inrs)
 
 This repository hosts the **project page** for ProPolar. ProPolar orthogonalizes momentum within a low-rank
 subspace whose rank grows during INR training, and holds the peak learning rate until the rank saturates.
@@ -29,9 +31,9 @@ subspace whose rank grows during INR training, and holds the peak learning rate 
 
 ## Links
 
-- **Project page**: to be added after deployment
-- **Paper**: to be added
-- **Code**: coming soon
+- **Project page**: https://pur3um.github.io/ProPolar/
+- **Paper**: [arXiv:2611.33567](https://arxiv.org/abs/2611.33567)
+- **Code**: https://github.com/pur3um/progressive-inrs
 
 ## BibTeX
 
@@ -51,19 +53,11 @@ subspace whose rank grows during INR training, and holds the peak learning rate 
 
 | Path | Content |
 | --- | --- |
-| `index.html` | The page. Search for `TODO` to find the remaining links. |
+| `index.html` | The page |
 | `static/css/propolar.css` | Page styles on top of the template's `index.css` |
 | `static/js/propolar.js` | Comparison sliders, NeRF table tabs, lightbox, and the schedule plot |
 | `static/js/index.js` | BibTeX copy and scroll-to-top from the template, without jQuery |
 | `static/images/` | Figures extracted from the paper PDF at their original resolution |
-
-## Before publishing
-
-1. **Deploy.** Push to GitHub and enable Pages under *Settings → Pages* with the `main` branch and the root folder.
-2. **Social preview.** Replace `USERNAME.github.io/ProPolar` in the `og:url`, `og:image`, and `twitter:image` tags with the live URL. Social cards need an absolute image URL.
-3. **Paper links.** Replace `href="#"` on the OpenReview, PDF, and arXiv buttons. A button left as `#` does nothing on click.
-4. **Code release.** Swap the grey `Code / Coming soon` element for the link template in the comment directly above it.
-5. **Optional.** Wrap author names in links to their homepages.
 
 ## Acknowledgements
 
