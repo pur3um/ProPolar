@@ -17,17 +17,6 @@
 This repository hosts the **project page** for ProPolar. ProPolar orthogonalizes momentum within a low-rank
 subspace whose rank grows during INR training, and holds the peak learning rate until the rank saturates.
 
-## Authors
-
-| Author | Affiliation |
-| --- | --- |
-| Pureum Kim | Korea University, IPA Lab |
-| Younggeon Ryu | Korea University, IPA Lab |
-| Dongyoon Lee | Korea University, IPA Lab |
-| Hae Beom Lee<sup>†</sup> | Korea University, IPA Lab |
-| Kyong Hwan Jin<sup>†</sup> | Korea University, IPA Lab |
-
-<sup>†</sup>Corresponding authors
 
 ## Links
 
